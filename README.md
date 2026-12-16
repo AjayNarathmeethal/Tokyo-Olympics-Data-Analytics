@@ -1,6 +1,6 @@
 # Tokyo 2020 Olympics — Azure End-to-End Data Engineering Project
 
-An end-to-end data engineering learning project based on the [Azure Olympic Data Engineering tutorial](https://youtu.be/IaA9YNlg5hM). The project demonstrates how Olympic datasets can move through an Azure data platform: ingestion into Azure Data Lake Storage Gen2, transformation with Azure Databricks and PySpark, and downstream analytics with Azure Synapse Analytics.
+An end-to-end data engineering learning project in Azure using the 2020 Tokyo Olympics Medal data. The project demonstrates how Olympic datasets can move through an Azure data platform: ingestion into Azure Data Lake Storage Gen2, transformation with Azure Databricks and PySpark, and downstream analytics with Azure Synapse Analytics.
 
 > **Project scope:** The repository contains the Databricks transformation notebook. Azure Data Factory pipelines, storage account configuration, Unity Catalog objects, and Synapse SQL/workspace artifacts were configured in the Azure ecosystem and are not included as source files in this repository.
 
@@ -209,5 +209,3 @@ These changes modernize the notebook's coding and access patterns; they do not m
 ## Acknowledgements
 
 This project was built as a learning exercise based on the [Azure Olympic Data Engineering Project tutorial by Darshil Parmar](https://youtu.be/IaA9YNlg5hM).
-
-The modernized notebook is an updated implementation of the transformation portion, not a claim that the entire Azure pipeline is provisioned by this repository.
